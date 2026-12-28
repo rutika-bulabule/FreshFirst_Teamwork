@@ -16,14 +16,6 @@
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
--- Current Database: `freshfirst_team`
---
-
-CREATE DATABASE /*!32312 IF NOT EXISTS*/ `freshfirst_team` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
-
-USE `freshfirst_team`;
-
---
 -- Table structure for table `action_history`
 --
 
@@ -410,7 +402,7 @@ CREATE TABLE `products` (
   CONSTRAINT `products_ibfk_1` FOREIGN KEY (`category_id`) REFERENCES `categories` (`category_id`),
   CONSTRAINT `products_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`user_id`),
   CONSTRAINT `chk_products_quantity_positive` CHECK ((`quantity` > 0))
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -645,7 +637,7 @@ CREATE TABLE `users` (
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`user_id`),
   UNIQUE KEY `username` (`username`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1065,6 +1057,54 @@ BEGIN
     FROM products
     WHERE quantity <= p_threshold
     ORDER BY quantity ASC;
+END ;;
+DELIMITER ;
+/*!50003 SET sql_mode              = @saved_sql_mode */ ;
+/*!50003 SET character_set_client  = @saved_cs_client */ ;
+/*!50003 SET character_set_results = @saved_cs_results */ ;
+/*!50003 SET collation_connection  = @saved_col_connection */ ;
+/*!50003 DROP PROCEDURE IF EXISTS `sp_product_rule_check_report` */;
+/*!50003 SET @saved_cs_client      = @@character_set_client */ ;
+/*!50003 SET @saved_cs_results     = @@character_set_results */ ;
+/*!50003 SET @saved_col_connection = @@collation_connection */ ;
+/*!50003 SET character_set_client  = cp850 */ ;
+/*!50003 SET character_set_results = cp850 */ ;
+/*!50003 SET collation_connection  = cp850_general_ci */ ;
+/*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
+/*!50003 SET sql_mode              = '' */ ;
+DELIMITER ;;
+CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_product_rule_check_report`(IN p_product_id INT)
+BEGIN
+    SELECT p.product_id, p.product_name,
+           'EXPIRY_DATE' AS rule_name,
+           IF(p.expiry_date < CURRENT_DATE, 'FAIL', 'PASS') AS rule_status
+    FROM products p WHERE p.product_id = p_product_id
+
+    UNION ALL
+
+    SELECT p.product_id, p.product_name,
+           'STORAGE_TEMPERATURE',
+           IF(p.storage_temperature IS NULL
+              OR p.storage_temperature < c.min_storage_temp
+              OR p.storage_temperature > c.max_storage_temp, 'FAIL', 'PASS')
+    FROM products p JOIN categories c ON c.category_id = p.category_id
+    WHERE p.product_id = p_product_id
+
+    UNION ALL
+
+    SELECT p.product_id, p.product_name,
+           'NEAR_EXPIRY',
+           IF(DATEDIFF(p.expiry_date, CURRENT_DATE) <= c.near_expiry_days,
+              'FAIL', 'PASS')
+    FROM products p JOIN categories c ON c.category_id = p.category_id
+    WHERE p.product_id = p_product_id
+
+    UNION ALL
+
+    SELECT p.product_id, p.product_name,
+           'POSITIVE_QUANTITY',
+           IF(p.quantity > 0, 'PASS', 'FAIL')
+    FROM products p WHERE p.product_id = p_product_id;
 END ;;
 DELIMITER ;
 /*!50003 SET sql_mode              = @saved_sql_mode */ ;
@@ -1588,4 +1628,4 @@ DELIMITER ;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-28 23:05:49
+-- Dump completed on 2026-12-28 23:29:26
