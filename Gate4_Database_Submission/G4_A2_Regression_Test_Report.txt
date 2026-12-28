@@ -1,0 +1,34 @@
+GATE 4 – DATABASE REGRESSION TEST REPORT
+
+OBJECTIVE
+Confirm that database corrections do not break existing functionality.
+
+REGRESSION TEST CASES
+
+RG01 – Primary key integrity
+Expected: Duplicate primary key is rejected.
+
+RG02 – Foreign key integrity
+Expected: Invalid references are rejected.
+
+RG03 – Required field validation
+Expected: Missing mandatory values are rejected.
+
+RG04 – Unique constraints
+Expected: Duplicate unique values are rejected.
+
+RG05 – CHECK constraints
+Expected: Invalid values are rejected.
+
+RG06 – Trigger behaviour
+Expected: Configured triggers execute correctly.
+
+RG07 – Stored procedure behaviour
+Expected: Existing procedures continue to work.
+
+RG08 – Audit history
+Expected: Configured audit records remain consistent.
+
+RESULTS
+Execution status: PENDING
+Actual results must be recorded after testing.

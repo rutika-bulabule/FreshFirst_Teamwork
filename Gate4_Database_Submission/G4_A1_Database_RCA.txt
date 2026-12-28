@@ -1,0 +1,26 @@
+GATE 4 – DATABASE ROOT CAUSE ANALYSIS
+
+Project: FreshFirst – Perishable Stock Verification Register
+Engine: Engine 1 – Database and Data Integrity
+
+PURPOSE
+Record the cause, impact, correction and verification of major database
+defects discovered during implementation and testing.
+
+RCA TEMPLATE
+
+Defect ID:
+Date detected:
+Affected table / database object:
+Observed behaviour:
+Expected behaviour:
+Root cause:
+Impact on data integrity:
+Corrective SQL change:
+Regression test performed:
+Final result:
+Evidence reference:
+
+IMPORTANT
+Only defects actually identified during testing should be entered.
+Do not invent defects or claim fixes without evidence.

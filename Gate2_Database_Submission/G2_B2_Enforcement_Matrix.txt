@@ -1,0 +1,13 @@
+GATE 2 – RULE ENFORCEMENT MATRIX
+
+Rule category                 Database enforcement to verify
+Required fields               NOT NULL
+Unique record identifiers     PRIMARY KEY / UNIQUE
+Valid relationships           FOREIGN KEY
+Allowed numeric ranges        CHECK
+Duplicate transaction rules  UNIQUE / transaction constraints
+Audit history                 Audit tables and triggers
+
+Rules requiring procedural validation must be identified separately.
+Do not claim a rule is database-enforced unless its SQL implementation
+and test evidence confirm it.

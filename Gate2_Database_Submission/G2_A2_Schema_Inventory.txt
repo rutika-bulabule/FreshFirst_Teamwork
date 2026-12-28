@@ -1,0 +1,52 @@
+GATE 2 – DATABASE SCHEMA INVENTORY
+Project: FreshFirst
+Database: freshfirst_team
+
+SQL FILES DISCOVERED
+D:\FreshFirst_Teamwork\database\action_actor_tracking_migration.sql
+D:\FreshFirst_Teamwork\database\action_audit_migration.sql
+D:\FreshFirst_Teamwork\database\customer_sales_migration.sql
+D:\FreshFirst_Teamwork\database\database_integrity_checks.sql
+D:\FreshFirst_Teamwork\database\freshfirst_team_backup.sql
+D:\FreshFirst_Teamwork\database\freshfirst_team_restore_test.sql
+D:\FreshFirst_Teamwork\database\freshfirst_team.sql
+D:\FreshFirst_Teamwork\database\stock_movement_log_migration.sql
+D:\FreshFirst_Teamwork\database\verification_procedure_validation_migration.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\action_actor_tracking_migration.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\action_audit_migration.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\database_integrity_checks.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\freshfirst_team_backup.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\freshfirst_team_restore_test.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\freshfirst_team.sql
+D:\FreshFirst_Teamwork\Database_Handover\SQL\verification_procedure_validation_migration.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\action_actor_tracking_migration.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\action_audit_migration.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\database_integrity_checks.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\freshfirst_team_backup.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\freshfirst_team_restore_test.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\freshfirst_team.sql
+D:\FreshFirst_Teamwork\_handover_check\SQL\verification_procedure_validation_migration.sql
+
+TABLES IDENTIFIED
+action_history
+actions
+categories
+customers
+history
+products
+sale_items
+sales
+stock_movements
+users
+verifications
+
+FOREIGN KEY TARGET TABLES IDENTIFIED
+actions
+categories
+customers
+products
+sales
+users
+
+Note: This inventory is extracted from available SQL scripts.
+It must be checked against the final database export before submission.

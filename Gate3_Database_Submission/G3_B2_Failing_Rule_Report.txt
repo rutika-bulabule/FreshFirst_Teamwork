@@ -1,0 +1,33 @@
+GATE 3 – BLOCKED RECORD AND FAILING RULE REPORT
+
+Project: FreshFirst
+Engine: Engine 1 – Database and Data Integrity
+
+OBJECTIVE
+Identify every rule violated by an invalid database record.
+
+REQUIRED REPORT FIELDS
+- Record identifier
+- Attempted operation
+- Rule name
+- Failure reason
+- Database error or rejection result
+- Test date
+- Test result
+
+EXAMPLE REPORT FORMAT
+
+Record ID: [Test record ID]
+Operation: [INSERT / UPDATE]
+Failing rule 1: [Actual constraint or rule name]
+Reason: [Actual failure reason]
+Failing rule 2: [Actual constraint or rule name]
+Reason: [Actual failure reason]
+Final result: BLOCKED
+
+IMPORTANT
+The database must actually expose all failing rule names for this
+requirement to be marked complete. A single generic SQL error does not
+prove that every failing rule has been returned.
+
+Execution status: PENDING

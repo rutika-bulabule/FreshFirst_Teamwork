@@ -1,0 +1,28 @@
+GATE 2 – RULE PARAMETERS AND VALIDITY
+
+Requirement: Rule parameters should be stored as data rather than
+being maintained only as hardcoded constants.
+
+Proposed parameter register structure:
+
+parameter_id
+rule_name
+parameter_name
+parameter_value
+unit
+valid_from
+valid_to
+is_active
+created_at
+updated_at
+
+Example parameter categories:
+- Minimum permitted stock quantity
+- Expiry warning period
+- Permitted temperature range
+- Verification thresholds
+
+IMPORTANT:
+This is a design specification. It does not claim that these columns
+or parameters already exist in the current database.
+Confirm existing tables before implementation.

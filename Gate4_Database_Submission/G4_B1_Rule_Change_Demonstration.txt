@@ -1,0 +1,25 @@
+GATE 4 – DATABASE RULE PARAMETER CHANGE DEMONSTRATION
+
+OBJECTIVE
+Demonstrate that changing a rule parameter stored as database data
+changes validation behaviour without changing application code.
+
+TEST PROCEDURE
+
+1. Identify the existing rule parameter table.
+2. Record the original parameter value and validity period.
+3. Execute a controlled test using the original value.
+4. Update the parameter value using an approved test transaction.
+5. Repeat the same test.
+6. Compare both outcomes.
+7. Restore the original value if testing a live database.
+
+EVIDENCE REQUIRED
+- Original parameter value
+- Updated parameter value
+- Original test result
+- Updated test result
+- Confirmation that no code was changed
+
+STATUS: PENDING
+Note: This demonstration requires an implemented, data-driven rule.

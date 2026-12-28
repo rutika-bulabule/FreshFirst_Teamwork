@@ -1,0 +1,18 @@
+GATE 2 – DATABASE WORKFLOW
+
+1. Receive a database transaction.
+2. Identify the target table.
+3. Check required fields and data types.
+4. Apply configured CHECK and UNIQUE constraints.
+5. Verify configured foreign-key relationships.
+6. Commit valid data or reject invalid data.
+7. Preserve audit information where configured.
+
+COMPLEXITY NOTE
+- Primary-key lookup: typically O(1) with a suitable hash index,
+  or O(log n) with a B-tree index.
+- Indexed foreign-key lookup: typically O(log n).
+- Full table scan: O(n).
+- Multi-table operations depend on indexes and query structure.
+
+These are general database complexity estimates, not measured benchmarks.

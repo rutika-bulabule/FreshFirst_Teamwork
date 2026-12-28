@@ -1,0 +1,17 @@
+GATE 4 – ENGINE 1 DATABASE WORKFLOW VALIDATION
+
+1. Receive a database transaction.
+2. Validate required values.
+3. Check configured database constraints.
+4. Verify primary and foreign key relationships.
+5. Execute permitted database operations.
+6. Reject invalid operations.
+7. Preserve configured audit history.
+8. Confirm final database state.
+
+SCOPE
+Database workflow only.
+Other engines are outside Engine 1 implementation responsibility.
+
+END-TO-END INTEGRATION EVIDENCE
+To be attached by the project team after all engines are integrated.

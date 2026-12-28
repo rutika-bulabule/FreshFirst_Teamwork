@@ -1,0 +1,23 @@
+GATE 2 – DATABASE ARCHITECTURE
+Project: FreshFirst – Perishable Stock Verification Register
+Engine: Engine 1 – Data and Integrity
+
+PURPOSE
+Engine 1 stores and protects the project's persistent data. It provides
+structured tables, primary keys, foreign keys, constraints, validation
+and audit history.
+
+DATABASE RESPONSIBILITIES
+1. Store product and stock information.
+2. Store verification and transaction records.
+3. Maintain relationships using database keys.
+4. Prevent invalid data through constraints and integrity checks.
+5. Maintain audit information where configured.
+6. Provide reliable data for the other project engines.
+
+BOUNDARY
+This document covers only the database engine. It does not implement
+frontend screens or backend application logic.
+
+DATABASE FILES FOUND: 23
+TABLES IDENTIFIED: 11
