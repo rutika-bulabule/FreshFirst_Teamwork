@@ -1,0 +1,22 @@
+ENGINE 1 - DATABASE NEGATIVE TEST EVIDENCE
+Date: 28-Dec-2026
+Database: freshfirst_team
+
+1. NOT NULL - PASS
+   ERROR 1048: Column 'full_name' cannot be null.
+
+2. UNIQUE username - PASS
+   ERROR 1062: Duplicate username rejected.
+
+3. FOREIGN KEY - PASS
+   ERROR 1452: Invalid category reference rejected.
+
+4. CHECK quantity - PASS
+   ERROR 3819: chk_products_quantity_positive violated.
+
+5. PRIMARY KEY - PASS
+   ERROR 1062: Duplicate primary key rejected.
+
+All five invalid insert tests were rejected.
+The initial NOT NULL test used an omitted value under non-strict SQL mode;
+it was corrected to an explicit NULL test.
