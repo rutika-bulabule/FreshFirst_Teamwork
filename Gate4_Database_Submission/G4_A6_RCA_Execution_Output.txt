@@ -1,0 +1,27 @@
+section
+GATE 4 - LIVE DATABASE RCA
+execution_time	database_name
+2026-12-29 13:58:31	freshfirst_team
+product_id	product_name	expiry_date	days_to_expiry	storage_temperature	min_storage_temp	max_storage_temp	quantity	expiry_finding	temperature_finding	quantity_finding
+1	Fresh Milk	2026-11-20	-39	5.00	2.00	8.00	20	EXPIRED	TEMPERATURE_OK	QUANTITY_OK
+2	Apple	2026-11-22	-37	6.00	4.00	12.00	30	EXPIRED	TEMPERATURE_OK	QUANTITY_OK
+3	Banana	2026-11-17	-42	8.00	4.00	12.00	25	EXPIRED	TEMPERATURE_OK	QUANTITY_OK
+4	Carrot	2026-11-25	-34	5.00	4.00	12.00	15	EXPIRED	TEMPERATURE_OK	QUANTITY_OK
+5	Bread	2026-11-18	-41	22.00	15.00	25.00	20	EXPIRED	TEMPERATURE_OK	QUANTITY_OK
+9	jam	2027-01-12	14	5.00	15.00	25.00	6	NOT_EXPIRED	TEMPERATURE_VIOLATION	QUANTITY_OK
+10	paneer	2027-01-18	20	6.00	2.00	8.00	2	NOT_EXPIRED	TEMPERATURE_OK	QUANTITY_OK
+section
+RCA SUMMARY COUNTS
+finding	affected_records
+Expired products	5
+Temperature violations	1
+Invalid quantities	0
+Near-expiry threshold matches (includes expired)	5
+section
+REFERENTIAL INTEGRITY CHECKS
+check_name	issue_count
+Products without category	0
+Sales without creator	0
+Sale items without sale	0
+final_status
+RCA QUERY COMPLETED
