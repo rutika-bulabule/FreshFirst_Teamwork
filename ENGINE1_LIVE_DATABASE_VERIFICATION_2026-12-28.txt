@@ -1,0 +1,40 @@
+FRESHFIRST - ENGINE 1 LIVE DATABASE VERIFICATION
+Date: 2026-12-28
+Database: freshfirst_team
+Verification source: MySQL information_schema (live database)
+
+Tables: 11
+Triggers: 11
+Procedures: 19
+Foreign keys: 16
+Check constraints: 6
+Unique constraints: 2
+Table: action_history
+Table: actions
+Table: categories
+Table: customers
+Table: history
+Table: products
+Table: sale_items
+Table: sales
+Table: stock_movements
+Table: users
+Table: verifications
+Sales column: sale_id
+Sales column: customer_id
+Sales column: created_by
+Sales column: sale_date
+Sales column: sale_status
+Sales column: total_amount
+Sales foreign key: fk_sales_created_by
+Sales foreign key: sales_ibfk_1
+
+SQL export:
+database/freshfirst_team_live_verified_2026-12-28.sql
+Export size: 65,992 bytes
+Export and destination file SHA256 match: verified.
+
+Scope: Engine 1 - Database / Data & Integrity.
+This report verifies database object inventory and schema metadata.
+It does not claim functional tests of all triggers/procedures or
+Engine 2, Engine 3, or full application integration.

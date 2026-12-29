@@ -1,0 +1,39 @@
+GATE 3 – ENGINE 1 DATABASE UNIT TEST PLAN
+
+Project: FreshFirst – Perishable Stock Verification Register
+Engine: Engine 1 – Data and Integrity
+
+OBJECTIVE
+Verify that the database protects data integrity and rejects invalid
+records through its configured database constraints and mechanisms.
+
+TEST CASES
+
+DB01 – Primary Key
+Expected: Duplicate primary-key values are rejected.
+
+DB02 – NOT NULL
+Expected: Missing mandatory values are rejected.
+
+DB03 – UNIQUE
+Expected: Duplicate values in uniquely constrained fields are rejected.
+
+DB04 – Foreign Key
+Expected: A reference to a nonexistent parent record is rejected.
+
+DB05 – CHECK Constraint
+Expected: Values violating configured CHECK conditions are rejected.
+
+DB06 – Referential Integrity
+Expected: Parent-child relationships remain valid.
+
+DB07 – Trigger Validation
+Expected: Configured triggers execute their intended database actions.
+
+DB08 – Stored Procedure
+Expected: Stored procedures execute with valid inputs and handle invalid
+inputs according to their definitions.
+
+IMPORTANT
+These are test cases to execute against the final database.
+Results must be recorded only after actual execution.

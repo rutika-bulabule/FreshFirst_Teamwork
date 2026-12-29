@@ -1,0 +1,25 @@
+GATE 3 – DATABASE BYPASS VALIDATION
+
+OBJECTIVE
+Confirm that database integrity does not depend only on a user interface
+or application form.
+
+TEST CASE 1 – Invalid Foreign Key
+Attempt to insert a child record using a nonexistent parent ID.
+Expected: Database rejects the record if the foreign key is configured.
+
+TEST CASE 2 – Missing Mandatory Field
+Attempt to insert a record without a mandatory field.
+Expected: Database rejects the record if NOT NULL is configured.
+
+TEST CASE 3 – Invalid Numeric Value
+Attempt to insert a value outside the configured CHECK condition.
+Expected: Database rejects the record if the CHECK constraint is enforced.
+
+TEST CASE 4 – Duplicate Unique Value
+Attempt to insert a duplicate value in a UNIQUE column.
+Expected: Database rejects the duplicate.
+
+RESULT
+Execution status: PENDING
+Evidence: Attach actual SQL execution output after testing.

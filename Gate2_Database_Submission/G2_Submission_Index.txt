@@ -1,0 +1,26 @@
+GATE 2 – ENGINE 1 SUBMISSION INDEX
+
+A1 – Database Architecture
+G2_A1_Database_Architecture.txt
+
+A2 – Schema Inventory and ER Diagram
+G2_A2_Schema_Inventory.txt
+G2_A2_ER_Diagram.mmd
+
+A3 – Database Interface Contract
+G2_A3_Database_Contract.txt
+
+A4 – Database Workflow and Complexity
+G2_A4_Database_Workflow.txt
+
+A5 – Integration Map
+G2_A5_Integration_Map.txt
+
+B1 – Rule Parameters and Validity
+G2_B1_Rule_Parameters.txt
+G2_B1_Rule_Parameters.sql
+
+B2 – Rule Enforcement
+G2_B2_Enforcement_Matrix.txt
+
+Scope: Engine 1 – Database and Data Integrity only.

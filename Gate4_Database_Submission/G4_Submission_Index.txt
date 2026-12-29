@@ -1,0 +1,23 @@
+GATE 4 – ENGINE 1 DATABASE SUBMISSION INDEX
+
+A1 – Database RCA
+G4_A1_Database_RCA.txt
+
+A2 – Regression Testing
+G4_A2_Regression_Test_Report.txt
+
+A3 – Database Workflow
+G4_A3_Database_Workflow.txt
+
+A4 – Database KPI Results
+G4_A4_Database_KPI_Report.txt
+
+B1 – Rule Parameter Change
+G4_B1_Rule_Change_Demonstration.txt
+
+SCOPE
+Engine 1 – Database and Data Integrity only.
+Frontend and backend implementation are excluded.
+
+G4_A5_Executed_Database_Evidence.sql - Executable regression, temporary rule-change and KPI checks.
+G4_A5_Executed_Database_Evidence.txt - Actual execution evidence.

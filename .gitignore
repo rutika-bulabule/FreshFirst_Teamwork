@@ -1,38 +1,10 @@
-# Python environments
-venv/
-.venv/
-backend/venv/
+# Private password-generation files - never commit
+database/set_user_password_hashes.sql
+generate_password_hashes.py
+verify_password_hashes.py
+# Private database backups - never commit
+database/freshfirst_team_private_backup_*.sql
 
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
+database/freshfirst_team_schema_only.sql
 
-# Environment and secret files
-.env
-.env.*
-!.env.example
-
-# Runtime files
-instance/
-*.log
-.DS_Store
-Thumbs.db
-
-# Backend backup files
-backend/app_backup.py
-backend/app_before_final_update.py
-backend/app_before_final_*.py
-backend/app_full_copy.txt
-backend/db_backup.py
-
-# Database backup files
-database/*.backup
-database/*_backup.sql
-database/*_restore_test.sql
-
-# Documentation backup files
-documentation/*.backup
-
-# Project startup file containing a local secret
-start_freshfirst.bat
+database/freshfirst_team_backup_*.sql

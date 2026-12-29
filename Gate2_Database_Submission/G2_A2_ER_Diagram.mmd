@@ -1,0 +1,119 @@
+erDiagram
+    action_history {
+        int action_history_id PK
+        int action_id
+        int actor_user_id
+        varchar_50_ event_type
+        enum__PENDING___IN_PROGRESS___DONE__ old_status
+        enum__PENDING___IN_PROGRESS___DONE__ new_status
+        text event_details
+        timestamp event_at
+    }
+    actions {
+        int action_id PK
+        int product_id
+        int assigned_to
+        varchar_80_ action_type
+        enum__CRITICAL___HIGH___MEDIUM___LOW___INSPECTION__ priority
+        enum__PENDING___IN_PROGRESS___DONE__ action_status
+        text description
+        timestamp created_at
+        timestamp completed_at
+    }
+    categories {
+        int category_id PK
+        varchar_60_ category_name UK
+        varchar_255_ image_path
+        decimal_5_2_ min_storage_temp
+        decimal_5_2_ max_storage_temp
+        int near_expiry_days
+    }
+    customers {
+        int customer_id PK
+        varchar_100_ customer_name
+        varchar_20_ phone
+        timestamp created_at
+    }
+    history {
+        int history_id PK
+        int product_id
+        int user_id
+        varchar_100_ activity
+        text details
+        timestamp activity_time
+    }
+    products {
+        int product_id PK
+        varchar_120_ product_name
+        int category_id
+        int quantity
+        decimal_10_2_ unit_price
+        varchar_20_ unit
+        date purchase_date
+        date expiry_date
+        decimal_5_2_ storage_temperature
+        int created_by
+        timestamp created_at
+        tinyint_1_ is_active
+        varchar_255_ image_path
+    }
+    sale_items {
+        int sale_item_id PK
+        int sale_id
+        int product_id
+        int quantity
+        decimal_10_2_ unit_price
+        decimal_12_2_ line_total
+    }
+    sales {
+        int sale_id PK
+        int customer_id
+        int created_by
+        timestamp sale_date
+        enum__COMPLETED___CANCELLED__ sale_status
+        decimal_12_2_ total_amount
+    }
+    stock_movements {
+        int movement_id PK
+        int product_id
+        int previous_quantity
+        int new_quantity
+        int quantity_change
+        enum__STOCK_IN___STOCK_OUT__ movement_type
+        varchar_255_ reason
+        int changed_by
+        timestamp changed_at
+    }
+    users {
+        int user_id PK
+        varchar_100_ full_name
+        varchar_50_ username UK
+        varchar_255_ password_hash
+        enum__ADMIN___MANAGER___STAFF__ role
+        timestamp created_at
+    }
+    verifications {
+        int verification_id PK
+        int product_id
+        int verified_by
+        decimal_5_2_ actual_temperature
+        enum__SAFE___WARNING___UNSAFE__ verification_status
+        varchar_255_ remarks
+        timestamp verified_at
+    }
+    actions ||--o{ action_history : "action_id"
+    users ||--o{ action_history : "actor_user_id"
+    products ||--o{ actions : "product_id"
+    users ||--o{ actions : "assigned_to"
+    products ||--o{ history : "product_id"
+    users ||--o{ history : "user_id"
+    categories ||--o{ products : "category_id"
+    users ||--o{ products : "created_by"
+    sales ||--o{ sale_items : "sale_id"
+    products ||--o{ sale_items : "product_id"
+    users ||--o{ sales : "created_by"
+    customers ||--o{ sales : "customer_id"
+    products ||--o{ stock_movements : "product_id"
+    users ||--o{ stock_movements : "changed_by"
+    products ||--o{ verifications : "product_id"
+    users ||--o{ verifications : "verified_by"

@@ -1,0 +1,37 @@
+FRESHFIRST – PERISHABLE STOCK VERIFICATION REGISTER
+ENGINE 1 – DATABASE AND DATA INTEGRITY
+GATE 2, GATE 3 AND GATE 4 SUBMISSION
+
+GATE 2 – ARCHITECTURE AND DESIGN
+Database architecture
+Schema inventory
+ER diagram source
+Database interface contract
+Database workflow and complexity
+Rule parameter design
+Rule enforcement matrix
+Integration Map
+
+GATE 3 – IMPLEMENTATION AND ENGINE READINESS
+Database unit test plan
+Database validation SQL
+Test evidence register
+Database bypass test plan
+Failing-rule report template
+
+GATE 4 – RCA, INTEGRATION AND FINAL VALIDATION
+Database RCA template
+Regression test report
+Database workflow validation
+Database KPI report
+Rule parameter change demonstration
+
+SCOPE
+Only Engine 1 – Database and Data Integrity.
+Frontend and backend implementation are excluded.
+
+EVIDENCE STATUS
+Documents and templates prepared.
+Actual database execution tests, measured KPIs,
+RCA results and rule-change demonstration remain
+to be completed and supported with actual evidence.

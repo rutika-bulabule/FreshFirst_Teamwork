@@ -1,5 +1,4 @@
-cd C:\FreshFirst_Teamwork
-python app.py-- FreshFirst Team
+-- FreshFirst Team
 -- Migration: Verification Procedure Input Validation
 -- Applied: 18 November 2026
 -- Database: freshfirst_team

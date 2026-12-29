@@ -1,0 +1,11 @@
+GATE 3 B2 - ALL FAILING RULES REPORT
+Date: 28-Dec-2026
+Database: freshfirst_team
+Procedure: sp_product_rule_check_report
+Test product: Apple (product_id=2)
+
+product_id	product_name	rule_name	rule_status 2	Apple	EXPIRY_DATE	FAIL 2	Apple	STORAGE_TEMPERATURE	PASS 2	Apple	NEAR_EXPIRY	FAIL 2	Apple	POSITIVE_QUANTITY	PASS
+
+Result:
+The procedure returns all four evaluated rule names and identifies
+both failing rules (EXPIRY_DATE and NEAR_EXPIRY) in the same report.

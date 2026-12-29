@@ -1,0 +1,23 @@
+GATE 4 – DATABASE KPI RESULTS
+
+Project: FreshFirst
+Engine: Engine 1 – Database and Data Integrity
+
+KPI MEASUREMENT REGISTER
+
+KPI 1 – Database integrity test pass rate
+Formula: Passed database tests / Executed database tests × 100
+
+KPI 2 – Invalid record rejection rate
+Formula: Invalid records rejected / Invalid records attempted × 100
+
+KPI 3 – Referential integrity
+Formula: Valid foreign-key relationships / Total tested relationships × 100
+
+KPI 4 – Regression test pass rate
+Formula: Passed regression tests / Executed regression tests × 100
+
+Actual measurements: PENDING
+Gate 1 target comparison: PENDING
+
+Do not enter estimated results as measured results.

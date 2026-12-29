@@ -1,0 +1,13 @@
+GATE 3 – DATABASE TEST EVIDENCE REGISTER
+
+Test ID | Test Description | Expected Result | Actual Result | Status
+DB01 | Primary key | Duplicate rejected | Pending | NOT TESTED
+DB02 | NOT NULL | Missing value rejected | Pending | NOT TESTED
+DB03 | UNIQUE | Duplicate rejected | Pending | NOT TESTED
+DB04 | Foreign key | Invalid reference rejected | Pending | NOT TESTED
+DB05 | CHECK | Invalid value rejected | Pending | NOT TESTED
+DB06 | Referential integrity | Relationship protected | Pending | NOT TESTED
+DB07 | Trigger | Configured action executes | Pending | NOT TESTED
+DB08 | Stored procedure | Correct execution | Pending | NOT TESTED
+
+Do not change NOT TESTED to PASS without execution evidence.

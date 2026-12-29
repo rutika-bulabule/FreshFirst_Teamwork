@@ -1,0 +1,32 @@
+GATE 2 – ENGINE 1 DATABASE INTERFACE CONTRACT
+
+ENGINE
+Engine 1 – Data and Integrity
+
+INPUT
+- Product and stock data
+- Verification records
+- Transaction data
+- Rule parameters and validity periods, where configured
+
+DATABASE OPERATIONS
+- Insert valid records
+- Read stored records
+- Update permitted fields
+- Reject invalid records through configured constraints
+- Preserve relationships and audit history
+
+OUTPUT
+- Stored records
+- Validation success or database error
+- Integrity status
+- Audit information, where configured
+
+INTEGRITY CONTRACT
+1. Primary keys identify records uniquely.
+2. Foreign keys protect configured relationships.
+3. CHECK constraints validate configured conditions.
+4. UNIQUE constraints prevent configured duplicates.
+5. NOT NULL constraints protect required fields.
+
+Actual constraint names and behaviour must be confirmed from the SQL schema.

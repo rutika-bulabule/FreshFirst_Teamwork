@@ -1,0 +1,52 @@
+FRESHFIRST ENGINE 1 DATABASE INVENTORY
+Source: database\freshfirst_team_final_verified_2026-11-30.sql
+Audit date: 2026-12-28 22:59
+
+Tables: 11
+action_history
+actions
+categories
+customers
+history
+products
+sale_items
+sales
+stock_movements
+users
+verifications
+
+Triggers: 11
+trg_action_history_after_insert
+trg_action_history_after_update
+trg_action_history_prevent_delete
+trg_action_history_prevent_update
+trg_actions_before_insert
+trg_actions_before_update
+trg_history_prevent_delete
+trg_history_prevent_update
+trg_product_after_insert
+trg_product_after_update
+trg_stock_movement_after_update
+
+Procedures: 19
+sp_category_stock_report
+sp_customer_purchase_report
+sp_customer_register_report
+sp_daily_sales_report
+sp_expired_products_report
+sp_expiring_products_report
+sp_expiry_status_summary
+sp_generate_product_actions
+sp_low_stock_report
+sp_product_valuation_report
+sp_record_sale
+sp_sales_detail_report
+sp_sales_summary
+sp_search_products
+sp_stock_movement_report
+sp_stock_movement_summary
+sp_update_product_quantity_with_audit
+verify_product
+verify_product_temperature
+
+Note: Static SQL-file inspection only; live database execution not verified.

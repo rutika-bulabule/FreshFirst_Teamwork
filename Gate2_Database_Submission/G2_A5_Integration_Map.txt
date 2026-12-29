@@ -1,0 +1,41 @@
+GATE 2 – INTEGRATION MAP V2
+ENGINE 1 – DATABASE
+
+Project: FreshFirst – Perishable Stock Verification Register
+
+DATABASE COMPONENTS
+- Database schema
+- Tables and relationships
+- Constraints and indexes
+- Stored procedures, where present
+- Triggers, where present
+- Integrity and audit records
+
+DATABASE FILES
+action_actor_tracking_migration.sql
+action_audit_migration.sql
+customer_sales_migration.sql
+database_integrity_checks.sql
+freshfirst_team_backup.sql
+freshfirst_team_restore_test.sql
+freshfirst_team.sql
+stock_movement_log_migration.sql
+verification_procedure_validation_migration.sql
+action_actor_tracking_migration.sql
+action_audit_migration.sql
+database_integrity_checks.sql
+freshfirst_team_backup.sql
+freshfirst_team_restore_test.sql
+freshfirst_team.sql
+verification_procedure_validation_migration.sql
+action_actor_tracking_migration.sql
+action_audit_migration.sql
+database_integrity_checks.sql
+freshfirst_team_backup.sql
+freshfirst_team_restore_test.sql
+freshfirst_team.sql
+verification_procedure_validation_migration.sql
+
+SCOPE
+This map documents Engine 1 only. Other engines are shown as external
+consumers of database records and are not implemented in this submission.
