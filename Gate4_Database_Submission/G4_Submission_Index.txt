@@ -18,3 +18,6 @@ G4_B1_Rule_Change_Demonstration.txt
 SCOPE
 Engine 1 – Database and Data Integrity only.
 Frontend and backend implementation are excluded.
+
+G4_A5_Executed_Database_Evidence.sql - Executable regression, temporary rule-change and KPI checks.
+G4_A5_Executed_Database_Evidence.txt - Actual execution evidence.

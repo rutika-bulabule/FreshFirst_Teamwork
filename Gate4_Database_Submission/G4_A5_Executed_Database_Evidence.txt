@@ -1,0 +1,56 @@
+FRESHFIRST - ENGINE 1 - GATE 4 DATABASE EVIDENCE
+Execution date: 2026-12-29 13:57:41
+Database: freshfirst_team
+Procedure: sp_product_rule_check_report
+Execution exit code: 0
+
+TESTS:
+1. Live database counts.
+2. Existing product rule-report regression test.
+3. Temporary near-expiry parameter change.
+4. Transaction rollback and original-value verification.
+5. Current rule-violation KPI summary.
+
+ACTUAL MYSQL OUTPUT:
+test_title
+GATE 4 DATABASE REGRESSION AND RULE CHANGE TEST
+execution_time	database_name
+2026-12-29 13:57:41	freshfirst_team
+section_name
+LIVE DATABASE COUNTS
+Products	COUNT(*)
+Products	7
+Categories	4
+Users	3
+section_name
+REGRESSION TEST - ORIGINAL RULE RESULTS
+tested_product_id	tested_category_id
+1	2
+product_id	product_name	rule_name	rule_status
+1	Fresh Milk	EXPIRY_DATE	FAIL
+1	Fresh Milk	STORAGE_TEMPERATURE	PASS
+1	Fresh Milk	NEAR_EXPIRY	FAIL
+1	Fresh Milk	POSITIVE_QUANTITY	PASS
+section_name
+RULE CHANGE TEST - TEMPORARY PARAMETER UPDATE
+category_id	temporary_rule_value
+2	36500
+product_id	product_name	rule_name	rule_status
+1	Fresh Milk	EXPIRY_DATE	FAIL
+1	Fresh Milk	STORAGE_TEMPERATURE	PASS
+1	Fresh Milk	NEAR_EXPIRY	FAIL
+1	Fresh Milk	POSITIVE_QUANTITY	PASS
+category_id	restored_rule_value	original_rule_value	rollback_status
+2	3	3	RESTORED
+section_name
+CURRENT RULE VIOLATION KPI
+rule_name	failing_product_count
+EXPIRY_DATE	5
+NEAR_EXPIRY	5
+STORAGE_TEMPERATURE	1
+final_status
+GATE 4 TEST SCRIPT FINISHED
+
+
+RESULT:
+SQL execution completed. Inspect individual output and rollback_status before claiming all tests passed.
